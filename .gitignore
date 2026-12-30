@@ -1,0 +1,8 @@
+build/
+toolchain/
+__pycache__/
+*.exe
+*.bin
+calibration.txt
+backup/
+release/
